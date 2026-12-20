@@ -23,7 +23,7 @@ return {
 
     -- Can also leverage toggle functionality.
     -- If you use <leader> here, remove 't' — otherwise Neovim will add input delay to your <leader> when typing in the terminal to watch for the mapping.
-    vim.keymap.set({ 'n', 't' }, '<C-.>', function()
+    vim.keymap.set({ 'n' }, '<leader>.', function()
       require('snacks.terminal').toggle(opencode_cmd, snacks_terminal_opts)
     end, { desc = 'Toggle OpenCode' })
 

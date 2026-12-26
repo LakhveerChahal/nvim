@@ -14,13 +14,6 @@ vim.api.nvim_create_autocmd('LspAttach', {
             end, opts)
         end
 
-        -- Navigation (using Telescope)
-        vim.keymap.set('n', 'gd', '<cmd>Telescope lsp_definitions<CR>', opts)
-        vim.keymap.set('n', 'gD', '<cmd>Telescope lsp_declarations<CR>', opts)
-        vim.keymap.set('n', 'gi', '<cmd>Telescope lsp_implementations<CR>', opts)
-        vim.keymap.set('n', 'gt', '<cmd>Telescope lsp_type_definitions<CR>', opts)
-        vim.keymap.set('n', 'gr', '<cmd>Telescope lsp_references<CR>', opts)
-
         -- Information
         vim.keymap.set('n', 'H', vim.lsp.buf.hover, opts)
         vim.keymap.set('n', '<leader>sh', vim.lsp.buf.signature_help, opts)

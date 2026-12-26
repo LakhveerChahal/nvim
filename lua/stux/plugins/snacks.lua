@@ -46,5 +46,10 @@ return {
         { "<leader>ff", function() Snacks.picker.files() end, desc = "Snacks Picker" },
         { "<leader>fg", function() Snacks.picker.grep() end, desc = "Snacks Picker" },
         { "<leader>fb", function() Snacks.picker.buffers() end, desc = "Snacks Picker" },
+        { "gd", function() Snacks.picker.lsp_definitions() end, desc = "Goto Definition" },
+        { "gD", function() Snacks.picker.lsp_declarations() end, desc = "Goto Declaration" },
+        { "gi", function() Snacks.picker.lsp_implementations() end, desc = "Goto Implementation" },
+        { "gt", function() Snacks.picker.lsp_type_definitions() end, desc = "Goto Type Definition" },
+        { "gr", function() Snacks.picker.lsp_references() end, desc = "Goto References" },
     },
 }

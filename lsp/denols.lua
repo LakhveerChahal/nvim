@@ -1,7 +1,7 @@
 return {
   cmd = { 'deno', 'lsp' },
   root_markers = { 'deno.json', 'deno.jsonc' },
-  workspace_required = false,
+  workspace_required = true,
   filetypes = {
     'javascript',
     'javascriptreact',

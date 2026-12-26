@@ -42,5 +42,9 @@ return {
     },
     keys = {
         { "<leader>e", function() Snacks.explorer() end, desc = "Snacks Explorer" },
+        { "<C-p>", function() Snacks.picker.git_files() end, desc = "Snacks Picker" },
+        { "<leader>ff", function() Snacks.picker.files() end, desc = "Snacks Picker" },
+        { "<leader>fg", function() Snacks.picker.grep() end, desc = "Snacks Picker" },
+        { "<leader>fb", function() Snacks.picker.buffers() end, desc = "Snacks Picker" },
     },
 }
